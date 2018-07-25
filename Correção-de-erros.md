@@ -1,7 +1,12 @@
-# Caso apareça o seguinte erro na instalação do programa execute os seguintes passos:
+# Caso apareça algum dos seguintes erros na instalação do programa execute os seguintes passos:
 
-bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
+### bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
+![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/Erro.png)
 
-### 1.Abra o gerenciador de dispositivos:
-
+Caso durante a instalação apareça o erro:
+     bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
+Execute o comando:
+\\\
+sudo chmod +x ./install.sh
+\\\
 [Voltar para a página inicial](https://github.com/BrinoOficial/BrinoPy)
