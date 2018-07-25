@@ -7,10 +7,10 @@
      <code>bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
 Siga os passos:
 #### 1. Execute o comando na pasta "Brino":
-     <code>sudo chmod +x ./install.sh
+     sudo chmod +x ./install.sh
 
 #### 2. Execute o comando:
-    ./install.sh
+     ./install.sh
 #### 3. Se divertir!
 
 
