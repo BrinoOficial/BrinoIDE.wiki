@@ -4,7 +4,7 @@
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/Erro.png)
 
 ###Caso durante a instalação apareça o erro:
-     <code>bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh</code>
+     <code>bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
 Siga os passos:
 #### 1. Execute o comando na pasta "Brino":
      <code>sudo chmod +x ./install.sh</code>
