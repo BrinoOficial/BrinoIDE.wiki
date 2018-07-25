@@ -11,7 +11,7 @@ Siga os passos:
 
 #### 2. Execute o comando:
      ./install.sh
-#### 3. Se divertir!
+#### 3. Se diverta!
 
 
 [Voltar para a página inicial](https://github.com/BrinoOficial/BrinoPy)
