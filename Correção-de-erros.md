@@ -6,7 +6,7 @@
 Caso durante a instalação apareça o erro:
      bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
 Execute o comando:
-\\\
-sudo chmod +x ./install.sh
-\\\
+%---
+%sudo chmod +x ./install.sh
+%---
 [Voltar para a página inicial](https://github.com/BrinoOficial/BrinoPy)
