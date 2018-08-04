@@ -11,7 +11,19 @@ Siga os passos:
 
 #### 2. Execute o comando:
      ./install.sh
-#### 3. Se diverta!
+#### 3. Diverta-se!
+
+### "Windows protegeu o computador" solicite para executar o programa mesmo assim
+![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/Erro2.png)
+
+###Caso durante a instalação apareça a notificação:
+     <code>O Windows protegeu o computador - O Windows Defender SmartScreen impediu a inicialização de um aplicativo não reconhecido. Se você executar esse aplicativo o computador poderá ficar vulnerável.
+Siga os passos:
+#### 1. Clique em "mais informações"
+
+#### 2. Clique em "executar mesmo assim"
+
+#### 3. Prossiga com os passos de instalação.
 
 
 [Voltar para a página inicial](https://github.com/BrinoOficial/BrinoPy)
