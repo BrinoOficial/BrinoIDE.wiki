@@ -1,6 +1,6 @@
 # Caso um dos seguintes erros apareça ao tentar enviar algum código para a sua placa:
 
-### Seleção incorreta de porta ou Arduino desconectado
+### Seleção incorreta de porta ou Arduino desconectado ("avrdude: ser_open(): cant open device ".COM9": O sistema não pode encontrar o arquivo especificado")
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/PlacaErrada.jpeg)
 
 #### Assim como o nome desse tópico sugere, isso pode acontecer pelo fato do Arduino estar desconectado ou, em alguns casos, a porta correta não estar selecionada corretamente. Para selecionar a porta vá na aba superior do programa e entre em ferramentas > Porta e selecione a posta disponível. Caso apareça mensagem "Não há portas disponíveis" tente os passos a seguir:
@@ -23,7 +23,7 @@
 ### bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/Erro.png)
 
-###Caso durante a instalação apareça o erro:
+### Caso durante a instalação apareça o erro:
      <code>bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
 Siga os passos:
 #### 1. Execute o comando na pasta "Brino":
@@ -40,7 +40,7 @@ Siga os passos:
 
 
 
-###Caso durante a instalação apareça o erro:
+### Caso durante a instalação apareça o erro:
      <code>O Windows protegeu o computador - O Windows Defender SmartScreen impediu a inicialização de um aplicativo não reconhecido. Se você executar esse aplicativo o computador poderá ficar vulnerável.
 Siga os passos:
 #### 1. Clique em "mais informações"
