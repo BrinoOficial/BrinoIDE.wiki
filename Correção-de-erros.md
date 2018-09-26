@@ -1,3 +1,9 @@
+# Caso um dos seguintes erros apareça ao tentar enviar algum código para a sua placa:
+
+### Seleção incorreta de porta
+
+### Seleção incorreta de placa
+
 # Caso apareça algum dos seguintes erros na instalação do programa execute os seguintes passos:
 
 ### bash: ./install.sh: Permissão negada” digite no terminal “sudo chmod +x ./install.sh
