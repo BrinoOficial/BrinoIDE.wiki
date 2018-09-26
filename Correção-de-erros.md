@@ -1,8 +1,22 @@
 # Caso um dos seguintes erros apareça ao tentar enviar algum código para a sua placa:
 
-### Seleção incorreta de porta
+### Seleção incorreta de porta ou Arduino desconectado
+![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/PlacaErrada.jpeg)
+
+#### Assim como o nome desse tópico sugere, isso pode acontecer pelo fato do Arduino estar desconectado ou, em alguns casos, a porta correta não estar selecionada corretamente. Para selecionar a porta vá na aba superior do programa e entre em ferramentas > Porta e selecione a posta disponível. Caso apareça mensagem "Não há portas disponíveis" tente os passos a seguir:
+
+#### 1. Tente conectar o Arduino em outras portas USB de seu computador e tente novamente;
+
+#### 2. Se o problema ainda persistir, tente reiniciar o computador;
+
+#### 3. Se o problema ainda persistir, tente trocar o cabo USB usado;
+
+#### 4. Se o problema ainda persistir, teste o Arduino em outro computador.
 
 ### Seleção incorreta de placa
+![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/PortaErrada.jpeg)
+
+#### Assim como o nome desse tópico sugere, isso acontece pela placa conectada não ser a escolhida no programa. Para solucionar esse problema vá na aba superior do programa e entre em ferramentas > Placa e selecione o modelo usado em seu projeto.
 
 # Caso apareça algum dos seguintes erros na instalação do programa execute os seguintes passos:
 
