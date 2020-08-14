@@ -1,4 +1,10 @@
-# Caso um dos seguintes erros apareça ao tentar enviar algum código para a sua placa:
+# Correções de erros:
+
+### Caso no momento da execução do programa apareça o erro: Fatal error detected: Failed to execute script main
+![Erro](https://github.com/BrinoOficial/BrinoPy/blob/master/Imagens/ScriptMainError.png)
+
+#### Esse tipo de erro ocorre quando o windows não é capaz de executar os arquivos do programa por falta de privilégios. Para solucionar este erro clique com o botão direito em cima do programa e execute como administrador
+
 
 ### Seleção incorreta de porta ou Arduino desconectado ("avrdude: ser_open(): cant open device ".COM9": O sistema não pode encontrar o arquivo especificado")
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/PlacaErrada.jpeg)
