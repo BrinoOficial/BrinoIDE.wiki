@@ -42,10 +42,6 @@ Siga os passos:
 ### "Windows protegeu o computador" solicite para executar o programa mesmo assim
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/BrinoPy/master/Imagens/Erro2.png)
 
-
-
-
-
 ### Caso durante a instalação apareça o erro:
      <code>O Windows protegeu o computador - O Windows Defender SmartScreen impediu a inicialização de um aplicativo não reconhecido. Se você executar esse aplicativo o computador poderá ficar vulnerável.
 Siga os passos:
@@ -55,5 +51,10 @@ Siga os passos:
 
 #### 3. Prossiga com os passos de instalação normal.
 
+
+# Contato
+
+Caso precise de ajuda pode entrar em contato com a gente!
+Nossas opções de contato estão disponíveis em: [Contato](https://brino.cc/contato)
 
 [Voltar para a página inicial](https://github.com/BrinoOficial/BrinoPy)
